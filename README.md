@@ -10,7 +10,7 @@ agent. Wraps the upstream [plannotator](https://plannotator.ai) CLI:
 - Configures AI-agent hooks (Claude Code, OpenCode, Codex, Pi, Gemini)
   so completed plans land in plannotator automatically.
 - Registers with the agent's `ServiceRegistry` under the `"plan"` type
-  so the meta plugin [`@vibecontrols/vibe-plugin-plan`](https://github.com/algoshred/vibe-plugin-plan)
+  so the meta plugin [`@vibecontrols/vibe-plugin-plan`](https://github.com/BurdenOff/vibe-plugin-plan)
   can dispatch to it.
 
 ## Install
@@ -102,8 +102,8 @@ bun run sanity   # format:check + lint + type:check + test + build
 
 - Website: <https://vibecontrols.com>
 - Documentation: <https://docs.vibecontrols.com>
-- Plugin SDK: <https://github.com/algoshred/vibecontrols-plugin-sdk>
-- All plugins: <https://github.com/algoshred?q=vibe-plugin-&type=all>
+- Plugin SDK: <https://github.com/BurdenOff/vibecontrols-plugin-sdk>
+- All plugins: <https://github.com/BurdenOff?q=vibe-plugin-&type=all>
 
 ## Credits
 
